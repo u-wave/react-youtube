@@ -55,7 +55,7 @@ jobs:
       - name: Install dependencies
         run: npm install
       - name: Install React ${{matrix.react-version}}
-        if: matrix.react-version != '18.x'
+        if: matrix.react-version != '19.x'
         run: |
           npm install --force --save-dev \
             react@${{matrix.react-version}} \
