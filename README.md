@@ -15,7 +15,7 @@ npm install @u-wave/react-youtube
 import YouTube from '@u-wave/react-youtube';
 
 <YouTube
-  video="x2to0hs"
+  video="ZuuVjuLNvFY"
   autoplay
 />
 ```
@@ -71,12 +71,13 @@ Create a YouTube player at `container`. `container` must be a ref object.
 Returns the `YT.Player` object, or `null` until the player is ready.
 
 ```js
+import { useRef } from 'react';
 import { useYouTube } from '@u-wave/react-youtube';
 
 function Player() {
   const container = useRef(null);
   const player = useYouTube(container, {
-    video: 'x2to0hs',
+    video: 'ZuuVjuLNvFY',
     autoplay: true,
   });
   console.log(player?.getVideoUrl());
